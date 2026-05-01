@@ -17,7 +17,9 @@ I obtained my Ph.D. in ECE at Cornell University in 2024, advised by Prof Jayade
 I graduated from the department of automation at Tsinghua University in 2018 with honor, advised by Prof. Yipeng Li. I also worked with Prof. Liwei Wang from Peking University. In addition, I worked as research intern in Google, Microsoft Research Asia, and Megvii (Face\+\+).
 
 == Preprints
-- [https://arxiv.org/abs/2507.22001 Pauli measurements are near-optimal for single-qubit tomography] \n Jayadev Acharya, Abhilash Dharmavarapu, Yuhan Liu, Nengkun Yu \n arXiv:2507.22001\[quant-ph\]
+- [https://arxiv.org/abs/2602.20698 High-Dimensional Robust Mean Estimation with Untrusted Batches] \n Maryam Aliakbarpour, Vladimir Braverman, Yuhan Liu, Junze Yin \n arXiv:2602.20698\[cs.LG\]
+
+- [https://arxiv.org/abs/2507.22001 Pauli measurements are near-optimal for single-qubit tomography] \n Jayadev Acharya, Abhilash Dharmavarapu, Yuhan Liu, Nengkun Yu \n Accepted as contributed talk at QIP 2026 as /Pauli Tomography at Your Fingertips/ \n arXiv:2507.22001\[quant-ph\]
 
 - [https://arxiv.org/abs/2408.17439 Quantum state testing with restricted measurements] \n *Yuhan Liu*, Jayadev Acharya \n arXiv:2408.17439\[quant-ph\]
 
@@ -25,9 +27,9 @@ I graduated from the department of automation at Tsinghua University in 2018 wit
 == Publication
 Author names are in alphabetical order unless otherwise indicated.
 
-- [https://arxiv.org/abs/2508.13959 Adversarially robust quantum state learning and testing] \n Maryam Aliakbarpour, Vladimir Braverman, Nai-Hui Chia, Yuhan Liu \n The 66th Annual Symposium on Foundations of Computer Science (FOCS 2025) 
+- [https://arxiv.org/abs/2508.13959 Adversarially robust quantum state learning and testing] \n Maryam Aliakbarpour, Vladimir Braverman, Nai-Hui Chia, Yuhan Liu \n The 66th Annual Symposium on Foundations of Computer Science (FOCS 2025) \n Accepted as contributed talk at QIP 2026 \n [https://www.nsf.gov/cise/updates/making-quantum-computers-resilient-adversarial-attacks?auHash=7dpZ8IYQ_OFiEDV6yK48yBnVWADyhz_EecfObRXTPRM NSF story][https://news.rice.edu/news/2025/rice-algorithms-take-quantum-adversary Rice News]
 
-- [https://arxiv.org/abs/2502.18170 Pauli measurements are not optimal for single-copy tomography] \n Jayadev Acharya, Abhilash Dharmavarapu, Yuhan Liu, Nengkun Yu \n The 57th Annual ACM Symposium on Theory of Computing (STOC 2025)
+- [https://arxiv.org/abs/2502.18170 Pauli measurements are not optimal for single-copy tomography] \n Jayadev Acharya, Abhilash Dharmavarapu, Yuhan Liu, Nengkun Yu \n The 57th Annual ACM Symposium on Theory of Computing (STOC 2025) \n Accepted as contributed talk at QIP 2026 as /Pauli Tomography at Your Fingertips/
 
 
 - [https://arxiv.org/abs/2401.09650 The role of randomness in quantum state certification with unentangled measurements] \n *Yuhan Liu*, Jayadev Acharya \n The 34th Annual Conference on Learning Theory (COLT 2024) 
