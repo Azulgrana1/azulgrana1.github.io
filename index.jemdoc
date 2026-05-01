@@ -17,7 +17,11 @@ I obtained my Ph.D. in ECE at Cornell University in 2024, advised by Prof Jayade
 I graduated from the department of automation at Tsinghua University in 2018 with honor, advised by Prof. Yipeng Li. I also worked with Prof. Liwei Wang from Peking University. In addition, I worked as research intern in Google, Microsoft Research Asia, and Megvii (Face\+\+).
 
 == Preprints
+Author names are in alphabetical order unless otherwise indicated.
+
 - [https://arxiv.org/abs/2602.20698 High-Dimensional Robust Mean Estimation with Untrusted Batches] \n Maryam Aliakbarpour, Vladimir Braverman, Yuhan Liu, Junze Yin \n arXiv:2602.20698\[cs.LG\]
+
+- [https://arxiv.org/abs/2512.05451 Shadow Tomography Against Adversaries] \n Maryam Aliakbarpour, Vladimir Braverman, Nai-Hui Chia, Chia-Ying Lin, Yuhan Liu, Aadil Oufkir, Yu-Ching Shen \n arXiv:2512.05451\[quant-ph\]
 
 - [https://arxiv.org/abs/2507.22001 Pauli measurements are near-optimal for single-qubit tomography] \n Jayadev Acharya, Abhilash Dharmavarapu, Yuhan Liu, Nengkun Yu \n Accepted as contributed talk at QIP 2026 as /Pauli Tomography at Your Fingertips/ \n arXiv:2507.22001\[quant-ph\]
 
